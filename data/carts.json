@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Rolex Watch",
+    "price": "$120",
+    "image": "../assets/images/watch1.jpg"
+  },
+
+  {
+    "id": 2,
+    "name": "Classic Rolex Watch",
+    "price": "$400",
+    "image": "../assets/images/watch2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Stylish Apple Smart Watch",
+    "price": "$120",
+    "image": "../assets/images/watch3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Stylish Apple Smart Led Watch",
+    "price": "$120",
+    "image": "../assets/images/watch4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Stylish Apple Neon Led Watch",
+    "price": "$160",
+    "image": "../assets/images/watch5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Smooth Trending All Gender Watches",
+    "price": "$150",
+    "image": "../assets/images/watch6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Premium Silver Watches for Real Men",
+    "price": "$190",
+    "image": "../assets/images/watch7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Premium Silver Watches for Real Men",
+    "price": "330",
+    "image": "../assets/images/watch8.jpg"
+  },
+
+  {
+    "id": 9,
+    "name": "Premium Silver Watches for Real Men",
+    "price": "330",
+    "image": "../assets/images/watch9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Premium Silver Watches for Real Men",
+    "price": "330",
+    "image": "../assets/images/watch9.jpg"
+  }
+
+
+
+
+
+
+]

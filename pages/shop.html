@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Your Desire Products</title>
+  <link rel="stylesheet" href="../styles/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/styles/shop.css">
+</head>
+<body>
+
+  <main>
+    <div class="container ">
+      <!-- Logo -->
+      <div class="logo">Shop<span>Era</span></div>
+
+      <!-- navlinks -->
+      <div class="navlinks">
+        <ul>
+          <nav>
+  <ul>
+    <li><a href="../index.html"><i class="fas fa-home"></i></a></li>
+    
+    <li><a href="../pages/shop.html"><i class="fa-solid fa-bag-shopping"></i></i>          </a></li>
+    <li> </a></li>
+    
+  </ul>
+</nav>
+
+        </ul>
+      </div>
+
+      
+    </div>
+  </main>
+
+  
+
+
+  
+   
+    <section class="search">
+      <div class="container">
+        <h1>watches for every occassion</h1>
+
+    <div class="container">
+      <form action="" onsubmit="searchProducts(searchProducts)">
+      <label for="" ">Search Premium watches</label>
+        <input type="text" placeholder="" id="search-item" >
+        <button type="submit">search</button>
+    </form>
+      </div>
+    </section>
+    
+
+
+
+    <div id="products" class="container">
+      
+
+    </div>
+    
+
+    
+    
+  
+  
+
+   <!-- CART ICON -->
+    <div class="cart-icon" onclick="toggleCheckout()">
+  🛒 <span class="cart-count">0</span>
+</div>
+
+<!-- PRODUCTS -->
+<div id="products"></div>
+
+<!-- CHECKOUT (HIDDEN BY DEFAULT) -->
+<div id="checkout" class="checkout hidden">
+  <h2>Checkout</h2>
+
+  <div id="cart-items"></div>
+
+  <h3>Total: $<span id="total-price">0</span></h3>
+
+  <button onclick="toggleCheckout()">Close</button>
+</div>
+
+
+   <!-- Footer -->
+  <footer class="footer fade-in">
+  <div class="footer-container container fade-in" >
+
+    <!-- Brand -->
+    <div class="footer-col fade-in">
+      <h2 class="logo">ShopEra</h2>
+      <p>Premium luxury watches crafted for timeless elegance and precision.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col fade-in">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/shop.html">Shop</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-col">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col fade-in">
+      <h3>Stay Updated</h3>
+      <p>Subscribe to get special offers and updates.</p>
+      <form>
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom container fade-in" >
+    <p>© 2026 ShopEra. All rights reserved.</p>
+
+    <div class="socials fade-in" >
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-twitter"></i>
+    </div>
+  </div>
+</footer>
+
+  
+   <!-- <script src="../functions/script.js"></script> -->
+   <!-- <script src="../functions/shop.js"></script>
+
+   <script src="../functions/addToCart.js"></script> -->
+   <script src="../functions/script.js"></script>
+   <script src="../functions/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Rolex Watch",
+    "price": "$120",
+    "image": "assets/images/watch1.jpg"
+  },
+
+  {
+    "id": 2,
+    "name": "Classic Rolex Watch",
+    "price": "$400",
+    "image": "assets/images/watch2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Stylish Apple Smart Watch",
+    "price": "$120",
+    "image": "assets/images/watch3.jpg"
+  }
+
+
+
+
+]
